@@ -552,7 +552,7 @@ function App(){
         <footer className="footer">
           <div className="f-links">
             <a href={GH} target="_blank" rel="noopener">GitHub</a>
-            <a href="https://github.com/leafpaper/claude-company-analysis" target="_blank" rel="noopener">分析 Skill</a>
+            <a href="https://github.com/leafpaper/Ashare-researchreport" target="_blank" rel="noopener">分析 Skill</a>
           </div>
           <div className="f-legal">报告由 AI 自动生成，不构成投资建议 · 数据更新 <span className="mono">{latest || '—'}</span></div>
         </footer>
