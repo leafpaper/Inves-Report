@@ -1,8 +1,59 @@
 ﻿// 本地预览兜底数据 (内容 = data/reports.json 快照)。线上以实时 fetch data/reports.json 为准。
 window.REPORTS_RAW = {
   "schema_version": "v1",
-  "last_updated": "2026-11-13",
+  "last_updated": "2026-12-30",
   "reports": [
+    {
+      "slug": "600889_南京工艺",
+      "ticker": "600889.SH",
+      "name": "南京工艺",
+      "name_cn": "南京工艺",
+      "sector": "–",
+      "market": "a",
+      "report_date": "2026-12-30",
+      "version": "v8.0",
+      "composite_score": null,
+      "verdict": "回避——现价 0 仓位、不开小仓博一把;等年报、摘帽和外资缺货退潮后的季报都出来,且股价回到合理价区间附近再重新看",
+      "verdict_tone": "bearish",
+      "quality_field": "部分好",
+      "action_gear": "回避",
+      "next_disclosure_date": "2027-03-09",
+      "review_hint": "",
+      "valuation_tag": "估值锚 6.06-6.76 元",
+      "one_liner": "现在回避:这只股票还叫 *ST京化,其实 2026 年 3 月起已经是做滚珠丝杠和直线导轨的南京工艺,今年生意确实一季比一季好,但现价约为合理价的两倍多。价格里已经提前算进了高端替代、机器人和还没开工的新厂房,最顺的情形两年后能赚三成左右,可这只有四分之一的可能,其余情形两年后仍要跌一半以上。第一批结果在 2027 年 3 月:年报看主业利润能不能保住三季度的劲头、价格有没有止跌,随后 3 月下旬到 4 月中旬出摘帽结果,但摘帽只去掉退市风险,不会让股价变便宜。更关键的是日本台湾货不再缺货之后增长还在不在,要等 2027 年一季报和中报才看得出;这几件事都落地、股价又回到合理价附近,才值得重新",
+      "metrics": [
+        {
+          "label": "行动档位",
+          "value": "回避",
+          "tone": "negative"
+        },
+        {
+          "label": "质地",
+          "value": "部分好",
+          "tone": "neutral"
+        },
+        {
+          "label": "贵不贵",
+          "value": "买完完美未来",
+          "tone": "neutral"
+        }
+      ],
+      "expected_return_short": "",
+      "badges": [
+        {
+          "label": "回避——现价 0 仓位、不开小仓博一把;等年报、摘帽和外资缺货退潮后的季报都出来,且股价回到合理价区间附近再重新看",
+          "variant": "red"
+        },
+        {
+          "label": "质地 部分好",
+          "variant": "amber"
+        },
+        {
+          "label": "赔率 买完完美未来",
+          "variant": "amber"
+        }
+      ]
+    },
     {
       "slug": "002475_立讯精密",
       "ticker": "002475.SZ",
